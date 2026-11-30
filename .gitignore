@@ -1,0 +1,5 @@
+backup*.json
+withdrawal_backup*.json
+*.log
+.DS_Store
+Thumbs.db
